@@ -7,7 +7,7 @@ DosLan Manual Update Archive (Official)
 
 1.6.3 Stable (codename;dlu163;NOTAVAILABLE)
 
-### Old versions: (Use --force to install an unsupported build^)
+### Old versions: (Use --force in more args to install an unsupported build^)
 
 1.5.1 Beta (codename;1.5.1_beta;NOTAVAILABLE;ESU)
 
