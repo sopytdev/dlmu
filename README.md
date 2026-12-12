@@ -14,4 +14,8 @@ DosLan Manual Update Archive (Official)
 1.4.1 Beta (codename;1.4.1_beta;NOTAVAILABLE;EOL)
 
 # Modding DosLan 1.7u
-Click Here. for the download link of the Mod Installer (NO_LINK_CURRENTLY)
+Heres some links to mod DosLan 1.7u and more!
+## M0dL2n
+v1.0 (NO_LINK_CURRENTLY)
+## Mod2Lan
+Not Currently released.
